@@ -81,6 +81,18 @@ genlayer deploy research_report.py --network bradbury
 The first line of the contract pins the GenLayer SDK version via the
 `# { "Depends": "py-genlayer:..." }` header.
 
+## Live deployment
+
+This contract is deployed and live on **GenLayer Studio**.
+
+- **Network:** GenLayer Studio (`https://studio.genlayer.com/api`)
+- **Contract address:** `0x2b3Abc58111B0F9f66acA6836445A8dff725d48B`
+- **Deployed version:** `2.0.0` (verified live via `get_version()`)
+- **Live data:** 1 report stored on-chain
+
+> Verified by a read-only `get_version()` call against the deployed contract;
+> the on-chain version matches the `VERSION` constant in the source file.
+
 ## License
 
 [MIT](./LICENSE)
